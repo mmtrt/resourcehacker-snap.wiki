@@ -7,19 +7,11 @@ connecting these snap will not work_
 
 **Stable**
 
-`sudo snap install resourcehacker`
-
-**Mandatory Plug**
-
-`sudo snap connect resourcehacker:process-control`
+`snap install resourcehacker`
 
 **Optional Plugs**
 
-`sudo snap connect resourcehacker:hardware-observe`
-
-`sudo snap connect resourcehacker:removable-media`
-
-`sudo snap connect resourcehacker:cups-control`
+`snap connect resourcehacker:removable-media`
 
 ## Fixes
 
